@@ -105,8 +105,9 @@ Please see [Task Examples](#task-examples)
 
 The default project in the setting applies to all files. You can set a separate default project for each file using command.
 
-![](/attachment/command-set-default-project-for-file.png) ![](/attachment/default-project-for-file-modal.png)
+[[/attachment/command-set-default-project-for-file.png|Set Default Project Command]] 
+[[/attachment/default-project-for-file-modal.png|Set Default Project Modal]]
 
 You can see the current file's default project in the status bar at the bottom right corner.  
-![](/attachment/statusBar.png)
+[[/attachment/statusBar.png|Status Bar]]
 
