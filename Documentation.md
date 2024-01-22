@@ -116,10 +116,11 @@ Please see [Task Examples](#task-examples)
 
 The default project in the setting applies to all files. You can set a separate default project for each file using command.
 
-[[/attachment/command-set-default-project-for-file.png|Set Default Project Command]] 
-[[/attachment/default-project-for-file-modal.png|Set Default Project Modal]]
+![Set Default Project](https://github.com/thesamim/TickTickSync/blob/master/attachment/command-set-default-project-for-file.png)
+![Set Default Project Modal](https://github.com/thesamim/TickTickSync/blob/master//attachment/default-project-for-file-modal.png)
 
 You can see the current file's default project in the status bar at the bottom right corner.  
-[[/attachment/statusBar.png|Status Bar]]
+
+![Status Bar](https://github.com/thesamim/TickTickSync/blob/master/attachment/statusBar.png)
 
 
