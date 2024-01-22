@@ -54,6 +54,17 @@ Examples:
 4. Full vault sync  
     By enabling this option, the plugin will automatically add `#ticktick` to all tasks, which will modify all files in the vault. **NOTE: This includes all tasks that are currently Items of a task.**
 
+### Manual Operations
+#### Manual Sync
+Click "Sync" button to force syncrhronization
+#### Check Database
+Click "Check Database" to check for possible synchronization errors. 
+#### Debug Mode
+Turn on for additional debug logging. Useful for troubleshooting.
+#### Backup TickTick Data
+Click "Backup" to backup TickTick data, The backed-up files will be stored in the root directory of the Obsidian vault as CSV files compatible with TickTick's "Import Backup".
+
+**Note**: TickTick limits backups to 4 backups a day through the APO. Please use judiciously.
 ## Usage
 
 ### Task format
@@ -110,4 +121,5 @@ The default project in the setting applies to all files. You can set a separate 
 
 You can see the current file's default project in the status bar at the bottom right corner.  
 [[/attachment/statusBar.png|Status Bar]]
+
 
