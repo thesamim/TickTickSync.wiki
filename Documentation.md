@@ -124,3 +124,26 @@ You can see the current file's default project in the status bar at the bottom r
 ![Status Bar](https://github.com/thesamim/TickTickSync/blob/master/attachment/statusBar.png)
 
 
+# Warnings and Cautions
+## New date handling
+:warning:
+
+CAUTION!
+Issues [16](https://github.com/thesamim/TickTickSync/issues/16) and [31](https://github.com/thesamim/TickTickSync/issues/31) referring to the inability to use the Tasks plugin query functionality have been resolved. BUT the Tasks plugin does not handle time in due date.
+
+Please see the following issues in Tasks for details:
+
+https://github.com/obsidian-tasks-group/obsidian-tasks/issues/1505
+https://github.com/obsidian-tasks-group/obsidian-tasks/issues/2444
+https://github.com/obsidian-tasks-group/obsidian-tasks/issues/1505
+As of now:
+
+If you add a time element to a due date (eg: 📅 2024-01-25 15:00) from Obsidian, the due date and time will be set correctly in TickTick, but they will be stripped from Obsidian on task add.
+If you add a due date with a time element from TickTick, it will not appear in Obsidian. But the task will still have the time set correctly.
+If you then update that task, the time should be preserved. I say should because I have not tested all timezone difference variants.
+If you wish existing tasks to be query compatible, update them from TickTick. When they are synced back in, they will be in the correct format.
+If this is not desirable behavior: Please let me know and I can make this a setting (eg: "Time is important to me, Task Queries aren't", "Time is not important to me, Task queries are") to determine the TickTickSync behavior.
+
+Of course, if Tasks is updated to deal with this issue, TickTickSync will be updated to not mess with the time element anymore.
+
+:warning:
