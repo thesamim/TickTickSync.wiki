@@ -123,8 +123,36 @@ You can see the current file's default project in the status bar at the bottom r
 
 ![Status Bar](https://github.com/thesamim/TickTickSync/blob/master/attachment/statusBar.png)
 
+### Moving Tasks
+
+#### Moving a Task in TickTick:
+
+Drag and drop the task between projects.
+
+* If the target project is a project which is [assigned to a default file](https://github.com/thesamim/TickTickSync/wiki/Documentation#set-a-default-project-for-each-file-separately) the Task will end up in that file in your vault.
+* If the target project is a project that is not [assigned to a default file](https://github.com/thesamim/TickTickSync/wiki/Documentation#set-a-default-project-for-each-file-separately) the Task will end up in the assigned default file.
+
+#### Moving a Task in Obsidian:
+
+Cut and Paste the task between files.
+
+* If the target file has a default project, the task will be moved to the same project in TickTick
+* If the target file does not have a default project, the task will be moved to the designated default project in TickTick
+* If the target file does not have a default project, and not default project for TickTickSync is assigned, the task will be moved to the Inbox in TickTick
+
+### Changing Task hierarchy
+
+All Task hierarchy changes are reflected after a synchronization cycle.
+
+
+
+
 
 # Warnings and Cautions
+## Inbox Task Handling
+
+If you set a default folder in TickTickSync, and it is NOT the Inbox, and you do not have a default file for the Inbox, tasks created in the Inbox will be moved to the default folder and file.
+
 ## New date handling
 :warning:
 
