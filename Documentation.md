@@ -166,11 +166,8 @@ https://github.com/obsidian-tasks-group/obsidian-tasks/issues/2444
 https://github.com/obsidian-tasks-group/obsidian-tasks/issues/1505
 As of now:
 
-If you add a time element to a due date (eg: 📅 2024-01-25 15:00) from Obsidian, the due date and time will be set correctly in TickTick, but they will be stripped from Obsidian on task add.
-If you add a due date with a time element from TickTick, it will not appear in Obsidian. But the task will still have the time set correctly.
-If you then update that task, the time should be preserved. I say should because I have not tested all timezone difference variants.
-If you wish existing tasks to be query compatible, update them from TickTick. When they are synced back in, they will be in the correct format.
-If this is not desirable behavior: Please let me know and I can make this a setting (eg: "Time is important to me, Task Queries aren't", "Time is not important to me, Task queries are") to determine the TickTickSync behavior.
+If you add a time element to a due date (eg: 📅 2024-01-25 15:00) from Obsidian, the due date and time will be set correctly in TickTick. The time should be preserved across synchronizations. 
+
 
 Of course, if Tasks is updated to deal with this issue, TickTickSync will be updated to not mess with the time element anymore.
 
