@@ -25,7 +25,9 @@
 #### Limit Synchronization
 To limit the tasks TickTickSync will synchronize from TickTick to Obsidian you can select a tag or project(list). If a tag is entered, only tasks with that tag will be  synchronized. If a project(list) is selected, only tasks in that project will be synchronized. If  both are chosen only tasks with that tag in that project will be synchronized.")
 
-When limiting Tag or limiting project are chosen, any Task created in Obsidian with the tag #TickTick in any folder will be added to TickTick. the task can only be updated from Obsidian.
+When limiting project is chosen, only tasks in the file with the project default will be synchronized. All other tasks will be ignored.
+
+When a limiting Tag any Task created in Obsidian with the tag #TickTick and the limiting tag, it will be added to TickTick.
 
 Examples:
 
