@@ -156,6 +156,8 @@ All Task hierarchy changes are reflected after a synchronization cycle.
 If you set a default folder in TickTickSync, and it is NOT the Inbox, and you do not have a default file for the Inbox, tasks created in the Inbox will be moved to the default folder and file.
 
 ## New date handling
+Please note: In addition to the date handling improvements, it is now possible to use the Scheduled date emoji as the due date. As a side effect: If there are multiple dates on the task that can be interpreted as a due date, only the last date will be used. The others will be deleted. If you prefer different handling of dates, please either open an [issue](https://github.com/thesamim/TickTickSync/issues) or start a [discussion](https://github.com/thesamim/TickTickSync/discussions) with your thoughts.
+
 :warning:
 
 CAUTION!
