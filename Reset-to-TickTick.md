@@ -1,7 +1,7 @@
-# CAUTION: deleting files from your vault is dangerous. Please be sure to the back everything up before doing anything to your vault.
+# CAUTION: deleting files from your vault is dangerous. Please be sure to back everything up before doing *anything* to your vault.
 
 
-## If you want to start over, and are feeling pretty brave :) :
+## If you want to start over, and are feeling pretty brave 🙏 :
 
 1. Close Obsidian everywhere.
 1. Back up the default project file.
