@@ -46,9 +46,36 @@ applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>T
 <h3>Dates and Times are now respected</h3>
 <p>1.0.40 introduces proper handling of dates. In this release, Start/Scheduled date, Due date, Creation Date, Completed Date, Cancelled Date are all treated as distinct dates and preserved across synchronizations. Additionally, Start/Scheduled date times and Due date times are now handled. </p>
 <p><strong>Note:</strong> Regarding Start Date and Scheduled Date, TickTick only has Start Date. If you enter either a Start Date OR a Scheduled Date, it will be treated as a Start Date in TickTick. If you enter both a Start Date and a Scheduled Date the Start Date will be used for the TickTick Start Date. The Scheduled Date will be preserved, but not reflected in TickTick<p>
+<h3>Editing Times.</h3>
+Times associated with dates will be presented as follows:
+<h4>Only one date has a time</h4>
+<pre>- [ ] [hh:mm] task text #ticktick 📅 yyyy-mm-dd</pre>
+<h4>Two dates (Start/Scheduled date and Due date)</h4>
+<pre>- [ ] [hh:mm - hh:mm] task text #ticktick 🛫 yyyy-mm-dd 📅 yyyy-mm-dd</pre>
+
+To edit the time, you can either edit the times in the square brackets OR add new times after the date for which you want to alter the time. Please [See Examples below](https://github.com/thesamim/TickTickSync/wiki/Notable-Changes/#to-change-the-due-date-time).
+
 <h3>Examples:</h3>
 <h4>Task with Due Date, no Time</h4>
 <p>If you type:<p>
 <pre>- [ ] Task Entered with just a due date. 📅 2024-12-02 #ticktick</pre>
 <p>After Synchronization it will become:</p>
-<pre>- [ ] Task Entered with just a due date.  [link] #ticktick 📅 2024-12-02
+<pre>- [ ] Task Entered with just a due date.  [link] #ticktick 📅 2024-12-02</pre>
+<h4>Task with Due Date and Time</h4>
+<p>If you type:<p>
+<pre>- [ ] Task Entered with a due date and a time 📅 2024-12-02 10:00 #ticktick</pre>
+<p>After Synchronization it will become:</p>
+<pre>- [ ] [10:00] Task Entered with a due date and a time  [link] #ticktick 📅 2024-12-02</pre>
+<h4>Task With Start/Scheduled Date and time, and Due Date and time</h4>
+<p>If you type:<p>
+<pre>- [ ] Task Entered with a start date and time, and a due date and time 🛫 2024-12-02 10:00 📅 2024-12-05 11:00 </pre>
+<p>After Synchronization it will become:</p>
+<pre>- [ ] [10:00 - 11:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 🛫 2024-12-02</pre>
+<h5>To Change the due date time</h5>
+You can either now type:
+<pre>- [ ] [10:00 - 17:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 🛫 2024-12-02</pre></pre>
+OR
+<pre>- [ ] [10:00 - 11:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 17:00 🛫 2024-12-02</pre>
+In either case, after synchronization the task will become:
+<pre>- [ ] [10:00 - 17:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 🛫 2024-12-02 </pre>
+
