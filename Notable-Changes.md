@@ -46,11 +46,11 @@ applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>T
 <h3>Dates and Times are now respected</h3>
 <p>1.0.40 introduces proper handling of dates. In this release, Start/Scheduled date, Due date, Creation Date, Completed Date, Cancelled Date are all treated as distinct dates and preserved across synchronizations. Additionally, Start/Scheduled date times and Due date times are now handled. </p>
 <p><strong>Note:</strong> Regarding Start Date and Scheduled Date, TickTick only has Start Date. If you enter either a Start Date OR a Scheduled Date, it will be treated as a Start Date in TickTick. If you enter both a Start Date and a Scheduled Date the Start Date will be used for the TickTick Start Date. The Scheduled Date will be preserved, but not reflected in TickTick<p>
-<h3>Editing Times.</h3>
+<h3>Time representation.</h3>
 Times associated with dates will be presented as follows:
 <h4>Only one date has a time</h4>
 <pre>- [ ] [hh:mm] task text #ticktick 📅 yyyy-mm-dd</pre>
-<h4>Two dates (Start/Scheduled date and Due date)</h4>
+<h4>Two dates (Start/Scheduled date and Due date) have a time</h4>
 <pre>- [ ] [hh:mm - hh:mm] task text #ticktick 🛫 yyyy-mm-dd 📅 yyyy-mm-dd</pre>
 
 To edit the time, you can either edit the times in the square brackets OR add new times after the date for which you want to alter the time. Please [See Examples below](https://github.com/thesamim/TickTickSync/wiki/Notable-Changes/#to-change-the-due-date-time).
