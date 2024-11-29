@@ -46,6 +46,7 @@ applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>T
 <h3>Dates and Times are now respected</h3>
 <p>1.0.40 introduces proper handling of dates. In this release, Start/Scheduled date, Due date, Creation Date, Completed Date, Cancelled Date are all treated as distinct dates and preserved across synchronizations. Additionally, Start/Scheduled date times and Due date times are now handled. </p>
 <p><strong>Note:</strong> Regarding Start Date and Scheduled Date, TickTick only has Start Date. If you enter either a Start Date OR a Scheduled Date, it will be treated as a Start Date in TickTick. If you enter both a Start Date and a Scheduled Date the Start Date will be used for the TickTick Start Date. The Scheduled Date will be preserved, but not reflected in TickTick<p>
+<p><strong>Dates and Times are not handled for Task Items. If this is a big deal for you, please open an issue.</strong></p>
 <h3>Time representation.</h3>
 Times associated with dates will be presented as follows:
 <h4>Only one date has a time</h4>
