@@ -1,6 +1,6 @@
 # Notices of Notable Changes
 
-<h2 id='priorTo1.0.36'>Changes prior to 1.0.36 -- There are new Task Limiting rules</h2>
+<h2 id='priorTo1.0.36'>Changes prior to 1.0.36 -- New Task Limiting rules</h2>
 <p>Tasks tagged with <strong>#ticktick</strong> will always be uploaded to TickTick. 
 Tasks updated in Obsidian will always be updated to TickTick. Sychronization from TickTick 
 applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>Tag</b> are set in Settings.</p>
