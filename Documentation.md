@@ -29,6 +29,9 @@ When limiting project is chosen, only tasks in the file with the project default
 
 When a limiting Tag any Task created in Obsidian with the tag #TickTick and the limiting tag, it will be added to TickTick.
 
+Additionally, 1.0.36 introduced AND/OR capabilities see details here: [Task Limiting Rules.](https://github.com/thesamim/TickTickSync/wiki/Notable-Changes#changes-prior-to-1036----there-are-new-task-limiting-rules)
+
+
 Examples:
 
 
@@ -143,12 +146,7 @@ Cut and Paste the task between files.
 * If the target file does not have a default project, and not default project for TickTickSync is assigned, the task will be moved to the Inbox in TickTick
 
 ### Changing Task hierarchy
-
 All Task hierarchy changes are reflected after a synchronization cycle.
-
-
-
-
 
 # Warnings and Cautions
 ## Inbox Task Handling
@@ -156,23 +154,4 @@ All Task hierarchy changes are reflected after a synchronization cycle.
 If you set a default folder in TickTickSync, and it is NOT the Inbox, and you do not have a default file for the Inbox, tasks created in the Inbox will be moved to the default folder and file.
 
 ## New date handling
-Please note: In addition to the date handling improvements, it is now possible to use the Scheduled date emoji as the due date. As a side effect: If there are multiple dates on the task that can be interpreted as a due date, only the last date will be used. The others will be deleted. If you prefer different handling of dates, please either open an [issue](https://github.com/thesamim/TickTickSync/issues) or start a [discussion](https://github.com/thesamim/TickTickSync/discussions) with your thoughts.
-
-:warning:
-
-CAUTION!
-Issues [16](https://github.com/thesamim/TickTickSync/issues/16) and [31](https://github.com/thesamim/TickTickSync/issues/31) referring to the inability to use the Tasks plugin query functionality have been resolved. BUT the Tasks plugin does not handle time in due date.
-
-Please see the following issues in Tasks for details:
-
-https://github.com/obsidian-tasks-group/obsidian-tasks/issues/1505
-https://github.com/obsidian-tasks-group/obsidian-tasks/issues/2444
-https://github.com/obsidian-tasks-group/obsidian-tasks/issues/1505
-As of now:
-
-If you add a time element to a due date (eg: 📅 2024-01-25 15:00) from Obsidian, the due date and time will be set correctly in TickTick. The time should be preserved across synchronizations. 
-
-
-Of course, if Tasks is updated to deal with this issue, TickTickSync will be updated to not mess with the time element anymore.
-
-:warning:
+Date Handling has been updated to handle Times and to be Tasks plugin compatible. [Complete details here.](https://github.com/thesamim/TickTickSync/wiki/Notable-Changes#changes-from-1036-to-1040----new-datetime-handling)
