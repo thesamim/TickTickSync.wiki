@@ -45,6 +45,7 @@ applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>T
 <h2 id='priorTo1.0.40'>Changes from 1.0.36 to 1.0.40 -- New Date/Time Handling</h2>
 <h3>Dates and Times are now respected</h3>
 <p>⚠️<strong>NB: Old date formats will be converted on the next synchronization operation.</strong>⚠️</p>
+<p>⚠️<strong>NB: TickTickSync still doesn't handle the Tasks Plugin recurrence and task dependency data elements. If this is a big enough issue for enough people, I will add that functionality.</strong>⚠️</p>
 <p>1.0.40 introduces proper handling of dates. In this release, Start/Scheduled date, Due date, Creation Date, Completed Date, Cancelled Date are all treated as distinct dates and preserved across synchronizations. Additionally, Start/Scheduled date times and Due date times are now handled. </p>
 <p><strong>Note:</strong> Regarding Start Date and Scheduled Date, TickTick only has Start Date. If you enter either a Start Date OR a Scheduled Date, it will be treated as a Start Date in TickTick. If you enter both a Start Date and a Scheduled Date the Start Date will be used for the TickTick Start Date. The Scheduled Date will be preserved, but not reflected in TickTick<p>
 <p><strong>Dates and Times are not handled for Task Items. If this is a big deal for you, please open an issue.</strong></p>
