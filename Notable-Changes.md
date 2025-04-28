@@ -82,3 +82,26 @@ OR
 In either case, after synchronization the task will become:
 <pre>- [ ] [10:00 - 17:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 🛫 2024-12-02 </pre>
 
+<h2 id='priorTo1.1.1'>Changes from 1.0.40 to 1.1.1 -- Note synchronization</h2>
+<h3>Notes are now synchronized.</h3>
+<p>TickTickSync will now synchronize Notes</p>
+<p>Markdown is supported in TickTick. TickTick's implementation of Markdown is not exactly the same as Obsidian's. TickTickSync doesn't try to rationalize the differences. TickTickSync sends and receives the text as entered.<p>
+<h3>Notes will look like this in the file (IDs and links removed for clarity):</h3>
+
+```
+- [ ] Task with Just a Note
+  -------------------------------------------------------------
+  # A Note
+  ## This is the sub-heading in the note.
+  This is the content.
+  -------------------------------------------------------------
+```
+```
+- [ ] Task with Items and a Note
+  -------------------------------------------------------------
+  # With Items, the note looks slightly different
+  Items follow this text.
+  ------------------------------------------------------------- 
+	- [ ] First Item  
+	- [ ] Second Item 
+```
