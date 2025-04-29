@@ -6,6 +6,24 @@
 3.  Under `Installed plugins`, click the gear icon next to the `TickTickSync` plugin
 4. Click Login to get started. 
 
+## Cautions
+🚩
+>[!caution]
+> 
+> If you share a vault between Desktop and Mobile, it is critical that you use the same vault structure and TickTickSync settings everywhere you use your TickTick account. Differences
+> (eg: different folders, different default files, different default projects, etc) will cause unpredictable results.
+> 
+> If you share your files between Desktop and Mobile using an application that creates duplicate files when it encounters a conflict (eg: Syncthing), it is possible to trigger the duplication issue (see below.)
+> Strongly recommend handling those conflicts ASAP.
+>
+🚩
+
+⚠️ 
+
+>[!WARNING] 
+>It is possible to create duplicate projects/lists in TickTick. TickTickSync will show a warning and ask you to rename/move one of the duplicates because duplicate lists mess up synchronization. All synchronization will stop until the issue is handled.
+> 
+⚠️
 
 ## Notes
 1. TickTick lists are referred to as Projects in the plugin, and throughout documentation.
