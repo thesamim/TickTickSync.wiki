@@ -100,11 +100,13 @@ Options to force manual synchronization.
 #### Check Database
 Click "Check Database" to check for possible synchronization errors. 
 #### Debug Mode
-Turn on for additional debug logging. Useful for troubleshooting.
+Turn on for additional debug logging. Choose the debug level. Useful for troubleshooting.
+When Debug Node is turned on, you can select to skip backups on reload. Please use judiciously.
+
 #### Backup TickTick Data
 Click "Backup" to backup TickTick data, The backed-up files will be stored in the root directory of the Obsidian vault as CSV files compatible with TickTick's "Import Backup".
 
-**Note**: TickTick limits backups to 4 backups a day through the APO. Please use judiciously.
+**Note**: TickTick limits backups to 4 backups a day through the API. Please use judiciously.
 ## Usage
 
 ### Task format
@@ -151,6 +153,7 @@ Please see [Task Examples](#task-examples)
 </tr>
 </table>
 
+### Notes
 
 ### Set a default project for each file separately
 
