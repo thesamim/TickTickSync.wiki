@@ -90,7 +90,13 @@ Examples:
 
 ### Manual Operations
 #### Manual Sync
-Click "Sync" button to force syncrhronization
+Options to force manual synchronization.
+1. Click the "TickTickSync" button in the ribbon menu. ![image](https://github.com/user-attachments/assets/7e39ed10-317c-4498-bcd4-2a293838c53d)
+2. Invoke the "TickTickSync: Synchronize" command from the command palette. ![image](https://github.com/user-attachments/assets/2046b9db-08a7-41b2-8c57-e41fca1a75f8)
+3. Assign a short cut key to the "TickTickSync: Synchronize" command from settings.
+
+
+
 #### Check Database
 Click "Check Database" to check for possible synchronization errors. 
 #### Debug Mode
