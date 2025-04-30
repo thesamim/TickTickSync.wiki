@@ -154,9 +154,24 @@ Please see [Task Examples](#task-examples)
 </table>
 
 ### Notes
+Notes are now synchronized automatically. 
 
-### Set a default project for each file separately
+#### Note Rules:
+1. A Note starts on the line following its containing Task.
+2. A Note is indented the same number of tabs as its containing task **PLUS** two spaces.
+3. A Note has a separator line above and below the actual Note content.
+4. If a Task has Task Items, Task Items will follow the Note.
 
+##### Please note Tabs and Spacing:
+![image](https://github.com/user-attachments/assets/4b73304e-72af-47ed-9211-c253e665b2b4)
+
+##### A couple of examples:
+![image](https://github.com/user-attachments/assets/59c3465e-3a7d-4a4a-91d2-d3b51425357b)
+
+
+
+
+### Project Defaults
 The default project in the setting applies to all files. You can set a separate default project for each file using command.
 
 ![Set Default Project](https://github.com/thesamim/TickTickSync/blob/master/attachment/command-set-default-project-for-file.png)
