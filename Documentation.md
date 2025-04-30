@@ -25,7 +25,7 @@
 > 
 ⚠️
 
-## Notes
+## Things to know
 1. TickTick lists are referred to as Projects in the plugin, and throughout documentation.
 2. TickTickSync [back ups](https://github.com/thesamim/TickTickSync/wiki/Documentation#backup-ticktick-data) are now CSV files that are compatible with TickTick's "Import Backups."
 3. **All Task Deletion operations must be confirmed.**
