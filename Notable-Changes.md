@@ -108,8 +108,11 @@ In either case, after synchronization the task will become:
 
 <h2 id='priorTo1.1.7'>Changes from 1.1.1 to 1.1.7 -- Note and Default Project Settings</h2>
 <h3>Notes synchronization is now optional.</h3>
-Notes are synchronized by default. To prevent synchronization, go to settings:<br>
-![Note synchronization settings.](https://github.com/user-attachments/assets/37a39562-d04d-46c4-87a0-8259e896b903)
+Notes are synchronized by default. To prevent synchronization, go to settings:<br><br>
+
+![Note Synchronization Settings](https://github.com/user-attachments/assets/37a39562-d04d-46c4-87a0-8259e896b903)
+
 <h3>Default Project settings fix.</h3>
-To date, if a task was added to a file that did not have a default project association the task would be added correctly but an update to the Task from TickTick would cause the task to be added to Obsidian incorrectly. This is now fixed, additionally, the settings for default settings have been slightly clarified.<br>
-![Default Project Settings](https://github.com/user-attachments/assets/be7c02be-7e6f-4205-9f4e-5da954c965e4)
+To date, if a task was added to a file that did not have a default project association the task would be added correctly but an update to the Task from TickTick would cause the task to be added to Obsidian incorrectly. This is now fixed, additionally, the settings for default settings have been slightly clarified.<br><br>
+
+![Default Project Settings.](https://github.com/user-attachments/assets/be7c02be-7e6f-4205-9f4e-5da954c965e4)
