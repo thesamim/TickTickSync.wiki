@@ -116,3 +116,27 @@ Notes are synchronized by default. To prevent synchronization, go to settings:<b
 To date, if a task was added to a file that did not have a default project association the task would be added correctly but an update to the Task from TickTick would cause the task to be added to Obsidian incorrectly. This is now fixed, additionally, the settings for default settings have been slightly clarified.<br><br>
 
 ![Default Project Settings.](https://github.com/user-attachments/assets/be7c02be-7e6f-4205-9f4e-5da954c965e4)
+
+
+<h2 id='priorTo1.1.8'>Changes from 1.1.7 to 1.1.8 -- Link to Tasks now Configurable</h2>
+<h3>Link to Tasks in TickTick and Obsidian are now configurable</h3>
+In settings:
+
+![image](https://github.com/user-attachments/assets/c62f1777-3c41-4123-bbc3-4bc6c9ccdd69)
+<br>
+The options are:
+<br>
+![image](https://github.com/user-attachments/assets/ec621466-0f89-45f2-82a1-396caf27b716)
+<br>
+<h4>When syncing from TickTick to Obsidian</h4>
+<ul>
+<li><em>'No Link'</em>: Nothing will be added to the Task or to Notes </li>
+<li><em>'Link in Task'</em>: A link to the Task in TickTick will be added to the task line. (This is the current behavior, and the default setting.)</li>
+<li><em>'Link in Description'</em>: a link to the Task in TickTick will be added as the first line of the Task's Notes. NB: If Note Synchronization is disabled, this option is not available.</li>
+</ul>
+<h4>When syncing from Obsidian to TickTick</h4>
+<ul>
+<li><em>'No Link'</em>: Nothing will be added to the Task or to Notes</li>
+<li><em>'Link in Task'</em>: A link to the Task in Obsidian will be added to the task line. (This is the current behavior, and the default setting.)</li>
+<li><em>'Link in Description'</em>: a link to the Task in Obsidian will be added as the first line of the Task's Notes. NB: If Note Synchronization is disabled, this option is not available.</li>
+</ul>
