@@ -140,3 +140,23 @@ The options are:
 <li><em>'Link in Task'</em>: A link to the Task in Obsidian will be added to the task line. (This is the current behavior, and the default setting.)</li>
 <li><em>'Link in Description'</em>: a link to the Task in Obsidian will be added as the first line of the Task's Notes. NB: If Note Synchronization is disabled, this option is not available.</li>
 </ul>
+
+
+<h2 id='priorTo1.1.9'>Changes from 1.1.9 to 1.1.10 -- Several Changes</h2>
+<h3>Tasks created in a file will stay in that file.</h3>
+When you create a file that is not associated with a folder/list, that task will stay in that file when updated from TickTick.<br>
+eg: Task 123 is created in file foo.md. Task 123 is then updated from TickTick. The update will be applied to foo.md <br>
+Prior to this release, updates from TickTick would move Task 123 to the default project file causing duplicate task issues.<br>
+<br><b>NB: If you move Task 123 from one project/list to another, it will not be automatically moved in Obsidian. It will have to be moved manually.</b>
+<h3>Tasks Backup settings have moved to Manual Operations, and you can now set a folder for the backup</h3>
+You can chose to skip automatic backups, and you can set a folder for the backups:
+<img width="770" height="405" alt="image" src="https://github.com/user-attachments/assets/d6b53b06-9d84-4684-870d-c66bc06f7c6d" />
+<h3>Note separator is now configurable</h3>
+You can now choose your own delimiter string, or no delimiter at all for Notes.
+
+[Please see this suggestion for DataView compatability](https://github.com/blacksmithgu/obsidian-dataview/discussions/2604#discussioncomment-13584370)
+
+<br>
+<br>
+
+<img width="776" height="573" alt="image" src="https://github.com/user-attachments/assets/9736ec2d-3f65-4d13-a434-91619357845f" />
