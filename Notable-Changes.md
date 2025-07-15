@@ -158,5 +158,6 @@ You can now choose your own delimiter string, or no delimiter at all for Notes.
 
 <br>
 <br>
+<img width="778" height="559" alt="image" src="https://github.com/user-attachments/assets/91f86a7b-ec42-4cb3-a47f-ec190518eb53" />
 
-<img width="776" height="573" alt="image" src="https://github.com/user-attachments/assets/9736ec2d-3f65-4d13-a434-91619357845f" />
+
