@@ -47,9 +47,9 @@
 ### Sync Control
 
 1. Default folder location:  
-    If not set, TickTickSync saves Task files to the root folder ("/"). To choose an alternative directory, search for or type in the new folder name. 
+    By default, TickTickSync saves Task files to the vault root folder ("/"). To choose an alternative folder, search for or type in the new folder name. 
 2. Default project:  
-    Tasks are added to the default project associated with a file. If tasks are added to a file with no default project association, and no default project is set, tasks will go to the "Inbox". If you set a Default Project here, those tasks will go to that Project.
+    Tasks are added to the default project associated with a file. If tasks are added to a file with no default project association, and no default project is set, tasks will go to the "Inbox". If you set a Default Project here, those tasks will go to that Project instead.
 
 #### Limit Synchronization
 To limit the tasks TickTickSync will synchronize from TickTick to Obsidian you can select a tag or project(list). If a tag is entered, only tasks with that tag will be  synchronized. If a project(list) is selected, only tasks in that project will be synchronized. If  both are chosen only tasks with that tag in that project will be synchronized.")
