@@ -161,3 +161,8 @@ You can now choose your own delimiter string, or no delimiter at all for Notes.
 <img width="778" height="559" alt="image" src="https://github.com/user-attachments/assets/91f86a7b-ec42-4cb3-a47f-ec190518eb53" />
 
 
+<h2 id='priorTo1.1.14'>Can now login with SSO/2FA enabled account on Desktop</h2>
+<h3>Desktop SSO/2FA login added.</h3>
+On Desktop, if your account is set up with SSO (eg: you login with "youremail@gmail.com", and have not set up a password on TickTick ) or 2FA (Two Factor Authentication), you can now login using a Web Site login.<br><br>
+If your account set up with a username and password, you can still login using Regular Login.<br><br>
+Due to Mobile limitations, you can only login using Regular Login. However if your account is set up with SSO/2FA, you can login from desktop first, 	synchronize your vault your mobile device and you will be logged in.
