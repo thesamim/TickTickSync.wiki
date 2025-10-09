@@ -166,3 +166,14 @@ You can now choose your own delimiter string, or no delimiter at all for Notes.
 On Desktop, if your account is set up with SSO (eg: you login with "youremail@gmail.com", and have not set up a password on TickTick ) or 2FA (Two Factor Authentication), you can now login using a Web Site login.<br><br>
 If your account set up with a username and password, you can still login using Regular Login.<br><br>
 Due to Mobile limitations, you can only login using Regular Login. However if your account is set up with SSO/2FA, you can login from desktop first, 	synchronize your vault your mobile device and you will be logged in.
+
+
+<h2 id='priorTo1.1.15'>Note handling improvements.</h2>
+<h3>Can now have checklist items and TickTick Task links in notes.</h3>
+
+Enhanced Notes parsing to allow for checklists and linked tasks from TickTick.
+
+Additional improvement: To start a new note, just start the line after the task description with two spaces. You don't have to type the delimiters (if you had them set up) anymore.
+
+
+
