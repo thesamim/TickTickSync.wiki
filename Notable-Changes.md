@@ -1,5 +1,7 @@
 # Notices of Notable Changes
 
+<br>
+<hr>
 <h2 id='priorTo1.0.36'>Changes prior to 1.0.36 -- New Task Limiting rules</h2>
 <p>Tasks tagged with <strong>#ticktick</strong> will always be uploaded to TickTick. 
 Tasks updated in Obsidian will always be updated to TickTick. Sychronization from TickTick 
@@ -42,6 +44,8 @@ applies to all Tasks, <u>unless</u> a limiting <b>Project</b> or a limiting <b>T
 </table>
 <p>&nbsp;</p> 
 
+<br>
+<hr>
 <h2 id='priorTo1.0.40'>Changes from 1.0.36 to 1.0.40 -- New Date/Time Handling</h2>
 <h3>Dates and Times are now respected</h3>
 <p>⚠️<strong>NB: Old date formats will be converted on the next synchronization operation.</strong>⚠️</p>
@@ -82,6 +86,8 @@ OR
 In either case, after synchronization the task will become:
 <pre>- [ ] [10:00 - 17:00]  Task Entered with a start date and time, and a due date and time  [link] #ticktick  📅 2024-12-05 🛫 2024-12-02 </pre>
 
+<br>
+<hr>
 <h2 id='priorTo1.1.1'>Changes from 1.0.40 to 1.1.1 -- Note synchronization</h2>
 <h3>Notes are now synchronized.</h3>
 <p>TickTickSync will now synchronize Notes</p>
@@ -106,6 +112,8 @@ In either case, after synchronization the task will become:
 	- [ ] Second Item 
 ```
 
+<br>
+<hr>
 <h2 id='priorTo1.1.7'>Changes from 1.1.1 to 1.1.7 -- Note and Default Project Settings</h2>
 <h3>Notes synchronization is now optional.</h3>
 Notes are synchronized by default. To prevent synchronization, go to settings:<br><br>
@@ -117,7 +125,8 @@ To date, if a task was added to a file that did not have a default project assoc
 
 ![Default Project Settings.](https://github.com/user-attachments/assets/be7c02be-7e6f-4205-9f4e-5da954c965e4)
 
-
+<br>
+<hr>
 <h2 id='priorTo1.1.8'>Changes from 1.1.7 to 1.1.8 -- Link to Tasks now Configurable</h2>
 <h3>Link to Tasks in TickTick and Obsidian are now configurable</h3>
 In settings:
@@ -141,7 +150,8 @@ The options are:
 <li><em>'Link in Description'</em>: a link to the Task in Obsidian will be added as the first line of the Task's Notes. NB: If Note Synchronization is disabled, this option is not available.</li>
 </ul>
 
-
+<br>
+<hr>
 <h2 id='priorTo1.1.9'>Changes from 1.1.9 to 1.1.10 -- Several Changes</h2>
 <h3>Tasks created in a file will stay in that file.</h3>
 When you create a file that is not associated with a folder/list, that task will stay in that file when updated from TickTick.<br>
@@ -160,15 +170,17 @@ You can now choose your own delimiter string, or no delimiter at all for Notes.
 <br>
 <img width="778" height="559" alt="image" src="https://github.com/user-attachments/assets/91f86a7b-ec42-4cb3-a47f-ec190518eb53" />
 
-
-<h2 id='priorTo1.1.14'>Can now login with SSO/2FA enabled account on Desktop</h2>
+<br>
+<hr>
+<h2 id='priorTo1.1.14'>Changes from 1.1.11 to 1.1.4 -- Can now login with SSO/2FA enabled account on Desktop</h2>
 <h3>Desktop SSO/2FA login added.</h3>
 On Desktop, if your account is set up with SSO (eg: you login with "youremail@gmail.com", and have not set up a password on TickTick ) or 2FA (Two Factor Authentication), you can now login using a Web Site login.<br><br>
 If your account set up with a username and password, you can still login using Regular Login.<br><br>
 Due to Mobile limitations, you can only login using Regular Login. However if your account is set up with SSO/2FA, you can login from desktop first, 	synchronize your vault your mobile device and you will be logged in.
 
-
-<h2 id='priorTo1.1.15'>Note handling improvements.</h2>
+<br>
+<hr>
+<h2 id='priorTo1.1.15'>Changes from 1.1.15 to 1.1.6 -- Note handling improvements.</h2>
 <h3>Can now have checklist items and TickTick Task links in notes.</h3>
 
 Enhanced Notes parsing to allow for checklists and linked tasks from TickTick.
