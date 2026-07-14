@@ -172,7 +172,7 @@ You can now choose your own delimiter string, or no delimiter at all for Notes.
 
 <br>
 <hr>
-<h2 id='priorTo1.1.14'>Changes from 1.1.11 to 1.1.4 -- Can now login with SSO/2FA enabled account on Desktop</h2>
+<h2 id='priorTo1.1.14'>Changes from 1.1.11 to 1.1.14 -- Can now login with SSO/2FA enabled account on Desktop</h2>
 <h3>Desktop SSO/2FA login added.</h3>
 On Desktop, if your account is set up with SSO (eg: you login with "youremail@gmail.com", and have not set up a password on TickTick ) or 2FA (Two Factor Authentication), you can now login using a Web Site login.<br><br>
 If your account set up with a username and password, you can still login using Regular Login.<br><br>
@@ -180,7 +180,7 @@ Due to Mobile limitations, you can only login using Regular Login. However if yo
 
 <br>
 <hr>
-<h2 id='priorTo1.1.15'>Changes from 1.1.15 to 1.1.6 -- Note handling improvements.</h2>
+<h2 id='priorTo1.1.15'>Changes from 1.1.15 to 1.1.16 -- Note handling improvements.</h2>
 <h3>Can now have checklist items and TickTick Task links in notes.</h3>
 
 Enhanced Notes parsing to allow for checklists and linked tasks from TickTick.
